@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omwandho Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+    color: #fff;
+    overflow-x: hidden;
+  }
+  header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  }
+  header h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+  }
+  header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #fff;
+  }
+  .section {
+    padding: 50px 20px;
+    text-align: center;
+  }
+  .intro img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+    animation: rotate3d 20s linear infinite;
+  }
+  @keyframes rotate3d {
+    0% { transform: rotateY(0deg); }
+    100% { transform: rotateY(360deg); }
+  }
+  .buttons a {
+    display: inline-block;
+    margin: 10px;
+    padding: 15px 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #36d1dc, #5b86e5);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+  }
+  .contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  .contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+  }
+  .contact-form button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  .contact-form button:hover {
+    transform: translateY(-3px);
+  }
+  iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 20px;
+  }
+  footer {
+    padding: 30px 20px;
+    text-align: center;
+    background: #111;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Omwandho Graphic Designer</h1>
+  <p>Professional Graphic Design | 3D Animations | Creative Branding</p>
+</header>
+
+<section class="section intro">
+  <h2>About Me</h2>
+  <img src="https://i.imgur.com/your-image.jpg" alt="Peter Omwandho">
+  <p>Hello! I'm <strong>Peter Omwandho</strong>, a professional graphic designer specializing in 3D animations, branding, and creative digital designs. I bring visions to life and make your ideas visually stunning.</p>
+</section>
+
+<section class="section buttons">
+  <h2>Connect With Me</h2>
+  <a href="https://wa.me/254758560246" target="_blank">WhatsApp</a>
+  <a href="https://www.instagram.com/omwandhopeter89?igsh=MXR1MGJudHZlcXhucQ==" target="_blank">Instagram</a>
+  <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+  <a href="https://youtube.com/@omwandhographiclab?si=nkSatr2Hk1sp-a2T" target="_blank">YouTube</a>
+  <a href="https://www.tiktok.com/@omwandhodesigner?_r=1&_t=ZS-94Mawx2L0xp" target="_blank">TikTok</a>
+</section>
+
+<section class="section contact">
+  <h2>Contact Me</h2>
+  <form class="contact-form" action="mailto:omwandhopeter89@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<section class="section map">
+  <h2>Find Me on Google Maps</h2>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.735748952844!2d36.7907!3d-1.2921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10c8e2b0f0b3%3A0x53f0c57f74a9e3f7!2sNairobi%2C%20Kenya!5e0!3m2!1sen!2sus!4v1671234567890!5m2!1sen!2sus" 
+    allowfullscreen="" 
+    loading="lazy">
+  </iframe>
+</section>
+
+<footer>
+  <p>&copy; 2026 Omwandho Graphic Designer. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
